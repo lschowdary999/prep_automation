@@ -1,0 +1,8 @@
+*.zip
+input/
+output/
+processed/
+skipped/
+working/
+__pycache__/
+*.pyc
